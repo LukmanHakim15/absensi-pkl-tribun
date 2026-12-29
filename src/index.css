@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+@theme {
+  --color-tribun-navy: #0B1F3A;
+  --color-tribun-navy-hover: #15345E;
+  --color-tribun-crimson: #E11D48;
+  --font-sans: 'Plus Jakarta Sans', ui-sans-serif, system-ui, -apple-system, sans-serif;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #F8FAFC;
+  }
+}
+
+@media print {
+  @page {
+    size: A4 landscape;
+    margin: 12mm;
+  }
+
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
